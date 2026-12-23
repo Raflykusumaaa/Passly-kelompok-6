@@ -51,7 +51,7 @@ php artisan serve
 # buka http://127.0.0.1:8000
 ```
 
-**Prototipe Figma (jika ada):** [tautan Figma, pastikan "anyone with the link can view"]
+**Prototipe Figma (jika ada):** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
 
 ---
 
@@ -59,26 +59,31 @@ php artisan serve
 
 Sebuah kartu dianggap Done jika:
 
-- [ ] Kode (atau berkas desain) sudah digabung ke branch `main` lewat Pull Request
-- [ ] Pull Request sudah direview oleh satu teman satu tim
-- [ ] Sudah dicoba di browser dan di ponsel
-- [ ] Sesuai prototipe / rancangan
-- [ ] Sudah dilihat Product Owner
-- [ ] Tidak ada API key atau kata sandi di kode
+- [v ] Kode (atau berkas desain) sudah digabung ke branch `main` lewat Pull Request
+- [ v] Pull Request sudah direview oleh satu teman satu tim
+- [ v] Sudah dicoba di browser dan di ponsel
+- [v ] Sesuai prototipe / rancangan
+- [v ] Sudah dilihat Product Owner
+- [v ] Tidak ada API key atau kata sandi di kode
 
 ---
 
 ## 5. Catatan Uji Pengguna
 
-Diuji pada [jumlah] orang di luar tim. Tugas yang diberikan: "[tulis tugasnya]". Peneliti tidak membantu selama pengujian.
+Diuji pada 5 orang di luar tim. Tugas yang diberikan: 
+Pesan tiket
+Cetak tiket event
+coba rekoemendasi hotel terdekat
+
+Peneliti tidak membantu selama pengujian.
 
 | Pengguna | Tugas | Berhasil? | Hambatan yang terlihat | Perbaikan yang direncanakan |
 |---|---|---|---|---|
-| P1 | [tugas] | Ya/Tidak | [di mana ragu, apa kata pengguna] | [rencana perbaikan] |
-| P2 | [tugas] | Ya/Tidak | | |
-| P3 | [tugas] | Ya/Tidak | | |
+| P1 | Pesan tiket | Ya | tidak ada | harga awal harus mulai dari 0|
+| P2 | cetak tiket event | Ya |tidak ada | tidak ada |
+| P3 | coba rekoendasi hotel | Ya | tidak ada | tidak ada|
 
-**Ringkasan:** [contoh: 2 dari 3 pengguna berhasil menyelesaikan tugas tanpa bantuan.]
+**Ringkasan:** ke 5 responden tidak ada kesulitan dalam mengoperasikan web 
 
 ---
 
@@ -107,19 +112,10 @@ Poster dan foto dipakai untuk keperluan tugas kuliah non-komersial dengan mencan
 
 ## 8. Papan Kerja
 
-[Tautan Trello / Jira / Notion]
 
 ---
 
-## 9. Bukti Alur Utama
-
-[Satu rekaman layar atau tiga tangkapan layar yang memperlihatkan alur utama.]
-
-![Tangkapan layar 1](docs/screenshot-1.png)
-![Tangkapan layar 2](docs/screenshot-2.png)
-![Tangkapan layar 3](docs/screenshot-3.png)
-
-**Rekaman layar:** [tautan, jika ada]
+## 9. Bukti video pitching
 
 ---
 
