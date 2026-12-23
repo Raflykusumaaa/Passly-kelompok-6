@@ -57,7 +57,7 @@ class OrderController extends Controller
         $data = $request->validate([
             'name' => 'required|string|max:100',
             'email' => 'required|email|max:100',
-            'payment' => 'required|in:va,ewallet,card',
+            'payment' => 'required|in:qris',
         ]);
 
         $order = Order::create([
