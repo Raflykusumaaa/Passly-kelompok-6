@@ -100,3 +100,18 @@ header{transition:background .25s}
 .wide h2{font-size:24px;margin:40px 0 16px}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline}
 .sec-head a{font-weight:800;text-decoration:underline}
+
+/* Metode pembayaran */
+.pay{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.pay:last-of-type{border-bottom:0}
+.pay-body{flex:1;display:flex;flex-direction:column;gap:6px}
+.pay-title{font-weight:800;font-size:16px}
+.pay-sub{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--mut);font-size:13px}
+.badge{font-style:normal;font-weight:800;font-size:12px;padding:3px 10px;border-radius:6px;background:var(--box);color:var(--fg)}
+.pay input[type=radio]{width:22px;height:22px;accent-color:var(--ac);flex:none}
+.pay.off{opacity:.55;cursor:not-allowed}
+.soon{font-style:normal;font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:3px 12px;color:var(--mut);white-space:nowrap}
+.qr{display:flex;gap:18px;align-items:center;background:var(--box);border-radius:14px;padding:16px;margin-top:8px}
+.qr img{width:150px;height:auto;border-radius:10px;background:#fff;flex:none}
+@media (max-width:520px){.qr{flex-direction:column;text-align:center}}
+.qr[hidden]{display:none}
