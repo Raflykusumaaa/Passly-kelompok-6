@@ -2,20 +2,22 @@
 
 > Website pemesanan tiket event (olahraga, pameran, bazar, musik, seminar) yang merekomendasikan hotel terdekat dari lokasi acara.
 
-**Tautan repositori:** https://github.com/Raflykusumaaa/Passly-kelompok-4
+**repositori:** https://github.com/Raflykusumaaa/Passly-kelompok-4
 
-**Tautan Figma:** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
+**Figma:** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
+
+**Pitching** https://youtube.com/shorts/AQdQrW4Fwis?si=52DNTLXfzPWpa9UV 
+
 
 **Mata kuliah:** Technopreneurship, Pertemuan 12 (Implementasi MVP)
 
----
 
 ## 1. Anggota Tim dan Kartu Sprint
 
 | Anggota | Akun GitHub | Kartu Sprint | Branch | Pull Request |
 |---|---|---|---|---|
 | Rafly Kusuma Adisetiawan | Raflykusumaaa | Setup proyek, daftar dan detail event, checkout, Smart Journey dan Tiket Saya, pencarian hotel terdekat lewat API, tampilan (banner dan tata letak), data dan poster event | `setup-laravel`, `fitur-beranda-event`, `fitur-api-hotel`, `tampilan-lebar` | [PR #2](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/2), [PR #4](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/4) |
-| Bintang Permana putra | bintangpermana1140-netizen | Uji pengguna, dokumentasi, dan papan kerja | `docs-uji-pengguna` | [tautan PR] |
+| Bintang Permana putra | bintangpermana1140-netizen | Uji pengguna, dokumentasi, dan papan kerja | `docs-uji-pengguna` | https://github.com/Raflykusumaaa/Passly-kelompok-6/compare/main...bintang-pembayaran-qris |
 | Moh Aziz Firdiyansyah | firdiyansyahmohaziz-blip | Link hotel: tombol ke OTA dan pencatat klik (commit `e155dcc`) | `fitur-link-hotel` | [PR #3](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/3) |
 
 **Sprint Goal:** Pengguna dapat memilih event, membeli tiket (simulasi), lalu melihat hotel terdekat dari lokasi event dan menyimpannya ke Tiket Saya.
@@ -51,7 +53,7 @@ php artisan serve
 # buka http://127.0.0.1:8000
 ```
 
-**Prototipe Figma (jika ada):** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
+**Prototipe Figma:** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
 
 ---
 
@@ -85,7 +87,6 @@ Peneliti tidak membantu selama pengujian.
 
 **Ringkasan:** ke 5 responden tidak ada kesulitan dalam mengoperasikan web 
 
----
 
 ## 6. Hal yang Sengaja Belum Dibuat
 
@@ -103,21 +104,18 @@ Peneliti tidak membantu selama pengujian.
 | Data | Sumber |
 |---|---|
 | Hotel terdekat (radius 3 km dari titik lokasi event) | OpenStreetMap lewat Overpass API, data © OpenStreetMap contributors (lisensi ODbL). Jarak dihitung dari koordinat event |
-| Nama, tanggal, harga, dan poster event | [isi: sumber tiap event, misalnya akun resmi penyelenggara, beserta tanggal pengambilan] |
-| Foto banner Beranda (`konser.jpg`, `lari.jpg`, `pameran.jpg`) | [isi: sumber dan lisensi tiap foto] |
+| Nama, tanggal, harga, dan poster event |  HK Fun Run 2026 https://www.instagram.com/p/Dbk-uhozF9s/?utm_source=ig_web_button_share_sheet, Malang Bersepeda 2025 https://www.instagram.com/p/DPxv8CFEir6/?utm_source=ig_web_button_share_sheet
+| Foto banner Beranda (`konser.jpg`, `lari.jpg`, `pameran.jpg`) |
 
 Poster dan foto dipakai untuk keperluan tugas kuliah non-komersial dengan mencantumkan sumbernya.
-
----
 
 ## 8. Papan Kerja
 
 
----
 
 ## 9. Bukti video pitching
-
----
+Pitching berdurasi 1:40 pengambilan video dilakukan di kuliah bersama UNIMMA lt 10
+https://youtube.com/shorts/AQdQrW4Fwis?si=52DNTLXfzPWpa9UV 
 
 ## 10. Akses Dosen
 
