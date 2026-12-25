@@ -16,9 +16,9 @@
 
 | Anggota | Akun GitHub | Kartu Sprint | Branch | Pull Request |
 |---|---|---|---|---|
-| Rafly Kusuma Adisetiawan | Raflykusumaaa | Setup proyek, daftar dan detail event, checkout, Smart Journey dan Tiket Saya, pencarian hotel terdekat lewat API, tampilan (banner dan tata letak), data dan poster event | `setup-laravel`, `fitur-beranda-event`, `fitur-api-hotel`, `tampilan-lebar` | [PR #2](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/2), [PR #4](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/4) |
+| Rafly Kusuma Adisetiawan | Raflykusumaaa | Setup proyek, daftar dan detail event, checkout, Smart Journey dan Tiket Saya, pencarian hotel terdekat lewat API, tampilan (banner dan tata letak), data dan poster event | `setup-laravel`, `fitur-beranda-event`, `fitur-api-hotel`, `tampilan-lebar` | [PR #2] https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/2, [PR #4] https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/4 |
 | Bintang Permana putra | bintangpermana1140-netizen | Uji pengguna, dokumentasi, dan papan kerja | `docs-uji-pengguna` | https://github.com/Raflykusumaaa/Passly-kelompok-6/compare/main...bintang-pembayaran-qris |
-| Moh Aziz Firdiyansyah | firdiyansyahmohaziz-blip | Link hotel: tombol ke OTA dan pencatat klik (commit `e155dcc`) | `fitur-link-hotel` | [PR #3](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/3) 
+| Moh Aziz Firdiyansyah | firdiyansyahmohaziz-blip | Link hotel: tombol ke OTA dan pencatat klik (commit `e155dcc`) | `fitur-link-hotel` | [PR #3] https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/3
 
 **Sprint Goal:** Pengguna dapat memilih event, membeli tiket (simulasi), lalu melihat hotel terdekat dari lokasi event dan menyimpannya ke Tiket Saya.
 
