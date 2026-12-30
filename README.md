@@ -3,8 +3,11 @@
 > Website pemesanan tiket event (olahraga, pameran, bazar, musik, seminar) yang merekomendasikan hotel terdekat dari lokasi acara.
 
 **repositori:** https://github.com/Raflykusumaaa/Passly-kelompok-4
+
 **Figma:** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
+
 **Pitching** https://youtube.com/shorts/AQdQrW4Fwis?si=52DNTLXfzPWpa9UV 
+
 **Drive** https://drive.google.com/drive/folders/1sn0l_2hBZQinY8_9hejHOlyWNnSjZEls?usp=sharing
 
 **Mata kuliah:** Technopreneurship, Pertemuan 12 (Implementasi MVP)
