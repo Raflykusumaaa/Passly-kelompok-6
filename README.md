@@ -3,11 +3,9 @@
 > Website pemesanan tiket event (olahraga, pameran, bazar, musik, seminar) yang merekomendasikan hotel terdekat dari lokasi acara.
 
 **repositori:** https://github.com/Raflykusumaaa/Passly-kelompok-4
-
 **Figma:** https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1 
-
 **Pitching** https://youtube.com/shorts/AQdQrW4Fwis?si=52DNTLXfzPWpa9UV 
-
+**Drive** https://drive.google.com/drive/folders/1sn0l_2hBZQinY8_9hejHOlyWNnSjZEls?usp=sharing
 
 **Mata kuliah:** Technopreneurship, Pertemuan 12 (Implementasi MVP)
 
@@ -109,9 +107,33 @@ Peneliti tidak membantu selama pengujian.
 
 Poster dan foto dipakai untuk keperluan tugas kuliah non-komersial dengan mencantumkan sumbernya.
 
-## 8. Papan Kerja
+## 8. Papan kerja
 
+Pelacakan pekerjaan tim dilakukan melalui pembagian kartu sprint, *branch*, dan *Pull Request* pada repositori [Passly-kelompok-4](https://github.com/Raflykusumaaa/Passly-kelompok-4), serta dokumentasi pendukung di [Google Drive](https://drive.google.com/drive/folders/1sn0l_2hBZQinY8_9hejHOlyWNnSjZEls?usp=sharing) dan desain di [Figma](https://www.figma.com/design/EWriRj7Z0LOxr65hIh8kSV/Passly-kelompok-6?t=QrhpwCZxVtEk7Snz-1).
 
+### Ringkasan Status 
+
+| Backlog (Sprint Berikutnya) | To Do | In Progress / Review | Done |
+|---|---|---|---|
+| • `B-01` Login akun & riwayat lintas perangkat<br>• `B-02` Pembayaran sungguhan & booking hotel langsung<br>• `B-03` Harga per malam & foto hotel<br>• `B-04` Notifikasi & panel admin | • `P-09` Perbaikan harga awal mulai dari 0 (temuan P1) | • `P-08` Finalisasi dokumentasi README, sumber gambar banner, & kelengkapan tabel uji pengguna | • `P-01` Setup proyek Laravel<br>• `P-02` Daftar & detail event<br>• `P-03` API hotel terdekat (Overpass API)<br>• `P-04` Checkout simulasi, Smart Journey & Tiket Saya<br>• `P-05` Tampilan (banner, tata letak), data & poster event<br>• `P-06` Link hotel ke OTA & pencatat klik<br>• `P-07` Uji pengguna (5 responden) |
+
+### Daftar Kartu Sprint dan Status
+
+| ID | Kartu / Tugas | PIC | Branch / Bukti | Status |
+|---|---|---|---|---|
+| `P-01` | Setup proyek Laravel | Rafly Kusuma Adisetiawan | `setup-laravel` · [PR #2](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/2) | Done |
+| `P-02` | Daftar dan detail event | Rafly Kusuma Adisetiawan | `fitur-beranda-event` | Done |
+| `P-03` | Pencarian hotel terdekat lewat API (Overpass API, radius 3 km) | Rafly Kusuma Adisetiawan | `fitur-api-hotel` | Done |
+| `P-04` | Checkout (simulasi), Smart Journey, dan Tiket Saya | Rafly Kusuma Adisetiawan | `fitur-beranda-event` | Done |
+| `P-05` | Tampilan (banner dan tata letak), data, dan poster event | Rafly Kusuma Adisetiawan | `tampilan-lebar` | Done |
+| `P-06` | Link hotel: tombol arahkan ke OTA & pencatat klik | Moh Aziz Firdiyansyah | `fitur-link-hotel` (`e155dcc`) · [PR #3](https://github.com/Raflykusumaaa/Passly-kelompok-4/pull/3) | Done |
+| `P-07` | Uji pengguna (5 responden di luar tim) | Bintang Permana Putra | `docs-uji-pengguna` | Done |
+| `P-08` | Dokumentasi README dan papan kerja | Bintang Permana Putra | `docs-uji-pengguna` | In Progress |
+| `P-09` | Perbaikan pasca uji pengguna: harga awal mulai dari 0 | Tim (area checkout) | Masukan responden P1 | To Do |
+| `B-01` | Login akun dan riwayat pesanan lintas perangkat | Tim (Sprint berikutnya) | Tiket Saya saat ini pakai session browser | Backlog |
+| `B-02` | Pembayaran sungguhan dan pemesanan hotel langsung | Tim (Sprint berikutnya) | Saat ini simulasi & redirect ke OTA | Backlog |
+| `B-03` | Harga per malam dan foto hotel | Tim (Sprint berikutnya) | Belum tersedia dari Overpass API | Backlog |
+| `B-04` | Notifikasi dan panel admin | Tim (Sprint berikutnya) | Product Backlog Sprint berikutnya | Backlog |
 
 ## 9. Bukti video pitching
 Pitching berdurasi 1:40 pengambilan video dilakukan di kuliah bersama UNIMMA lt 10
